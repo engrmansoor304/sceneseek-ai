@@ -1,0 +1,8 @@
+# Inventory for a future authorized GPU worker, not an installation recipe.
+# Preserve the matching preinstalled CUDA 13.0 builds and Python 3.13 stack.
+# The tested notebook environment reports +cu130 for both torch packages.
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.20.2
+# OpenCV runtime reported 4.14.0 (distribution/build unconfirmed).
+# Worker isolation and cache availability must be verified separately.
